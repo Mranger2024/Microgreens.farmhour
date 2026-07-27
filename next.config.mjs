@@ -23,11 +23,17 @@ try {
       return; // Already downloaded
     }
 
+    const options = {
+      headers: {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
+      },
+    };
+
     const file = fs.createWriteStream(dest);
-    https.get(url, (response) => {
+    https.get(url, options, (response) => {
       // Handle redirects (Wikimedia Commons frequently redirects requests)
       if (response.statusCode === 301 || response.statusCode === 302) {
-        https.get(response.headers.location, (redirectResponse) => {
+        https.get(response.headers.location, options, (redirectResponse) => {
           if (redirectResponse.statusCode === 200) {
             redirectResponse.pipe(file);
             file.on('finish', () => {
@@ -37,7 +43,7 @@ try {
           } else {
             console.error(`[FarmHour Asset Manager] Redirect error for ${url}: Status ${redirectResponse.statusCode}`);
             file.close();
-            fs.unlinkSync(dest);
+            if (fs.existsSync(dest)) fs.unlinkSync(dest);
           }
         });
       } else if (response.statusCode === 200) {
@@ -49,7 +55,7 @@ try {
       } else {
         console.error(`[FarmHour Asset Manager] Failed to download from ${url}: Status ${response.statusCode}`);
         file.close();
-        fs.unlinkSync(dest);
+        if (fs.existsSync(dest)) fs.unlinkSync(dest);
       }
     }).on('error', (err) => {
       console.error(`[FarmHour Asset Manager] Error downloading from ${url}:`, err.message);
