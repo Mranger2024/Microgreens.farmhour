@@ -1,0 +1,45 @@
+# FarmHour Microgreens - Complete Business Knowledge Graph
+
+## Brand Overview
+FarmHour Microgreens is a premium urban agricultural technology and D2C fresh food company headquartered in Nellore, Andhra Pradesh, India. FarmHour operates state-of-the-art indoor climate-controlled vertical hydroponic farms. By growing microgreens in sterile, soil-free environments using RO-filtered water and LED light spectrums, FarmHour guarantees 100% pesticide-free, nutrient-dense living microgreens.
+
+## Product Lineup & Nutrition Profiles
+
+### 1. Broccoli Microgreens
+- **Key Compound**: Sulforaphane (Isothiocyanate). Contains up to 50 times more sulforaphane per gram than mature broccoli heads.
+- **Health Benefits**: Neutralizes free radicals, boosts liver detoxification pathways (Phase II enzymes), supports cardiovascular function, and provides potent anti-aging properties.
+- **Flavor Profile**: Mild, fresh, slightly peppery green taste.
+- **Price Range**: ₹149 - ₹199 per 100g box.
+
+### 2. Radish Microgreens (Rambo & Sango Pink)
+- **Key Compound**: Anthocyanins, Glucosinolates, Vitamin C, Vitamin B6, Folate.
+- **Health Benefits**: Enhances digestion, aids weight management, strengthens immune defense, and promotes skin radiance.
+- **Flavor Profile**: Zesty, spicy, crisp radish kick.
+- **Price Range**: ₹129 - ₹169 per 100g box.
+
+### 3. Sunflower Microgreens
+- **Key Compound**: Plant Protein (25% by dry weight), Zinc, Selenium, Vitamin E, Essential Amino Acids.
+- **Health Benefits**: Muscle recovery, hormone balance, thyroid function support, and sustained energy.
+- **Flavor Profile**: Rich, nutty, crunchy texture like fresh shoots.
+- **Price Range**: ₹139 - ₹179 per 100g box.
+
+### 4. Pea Shoots (Tendril Microgreens)
+- **Key Compound**: Vitamin A, Vitamin C, Vitamin K, Fiber, Iron, Potassium.
+- **Health Benefits**: Bone density preservation, vision protection, blood sugar regulation.
+- **Flavor Profile**: Sweet, refreshing, sugar-snap pea crunch.
+- **Price Range**: ₹129 - ₹159 per 100g box.
+
+## Subscription Plans & Pricing Model
+- **Weekly Superfood Box**: 2 fresh boxes delivered every week (8 boxes/month). ₹899/month.
+- **Family Immunity Box**: 4 fresh boxes delivered every week (16 boxes/month). ₹1,599/month.
+- **Custom Chef & Wellness Plan**: Bulk recurring delivery for restaurants, cafes, and health enthusiasts.
+
+## Geographic Coverage & Delivery Logistics
+- **Primary Delivery Hub**: Nellore, Andhra Pradesh (524001, 524002, 524003, 524004). Delivery time: Within 2-4 hours from harvest.
+- **Secondary Delivery Hub**: Kavali, Andhra Pradesh (524201, 524202). Scheduled morning delivery slots.
+- **Harvest Window**: Microgreens are harvested at 6:00 AM daily and packed in chilled, eco-friendly food-grade containers for immediate doorstep dispatch.
+
+## Sustainability & Technology Stack
+- **Zero Pesticides**: No synthetic fertilizers, insecticides, or chemical fungicides are used.
+- **95% Water Savings**: Hydroponic recirculating loop saves 95% more water compared to traditional soil farming.
+- **Zero Miles Logistics**: Hyperlocal urban micro-farms located inside city limits ensure minimal transport carbon footprint.
