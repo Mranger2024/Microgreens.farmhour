@@ -82,6 +82,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://farmhour.in",
   },
+  verification: {
+    google: "QUxuTZnQ6o2ghi6Bb0uCZSjQ4l6ln3NUqZfeA-zMDzk",
+  },
 };
 
 export default function RootLayout({
@@ -158,6 +161,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth">
       <head>
+        <meta name="google-site-verification" content="QUxuTZnQ6o2ghi6Bb0uCZSjQ4l6ln3NUqZfeA-zMDzk" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdGraph) }}
