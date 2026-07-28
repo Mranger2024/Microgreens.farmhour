@@ -18,11 +18,11 @@ export default function SubscriptionsPage() {
   };
 
   const benefitsList = [
-    "8 Fresh Deliveries per Month",
+    "8 Fresh Deliveries per Month (6 + 2 EXTRA FREE)",
     "2 Deliveries per Week (Every Tuesday & Friday)",
     "Same-Day Harvest Guarantee (within hours)",
     "Rotating Varieties (Broccoli, Radish, Sunflower, Pea Shoots, Mustard, Mixes)",
-    "Pesticide-Free, Soil-Free Cultivation",
+    "Sterilized Organic Cocopeat Cultivation",
     "Free Local Delivery (Nellore & Kavali)",
     "Priority Allocation (Your harvest is guaranteed)",
   ];
@@ -91,8 +91,8 @@ export default function SubscriptionsPage() {
                 </div>
 
                 <ul className="text-left space-y-3.5 text-xs font-semibold text-slate-600">
-                  <li className="flex items-center gap-2">
-                    <CheckCircle className="w-4 h-4 text-brand-secondary" /> 8 Deliveries per Month
+                  <li className="flex items-center gap-2 text-brand-primary font-bold">
+                    <CheckCircle className="w-4 h-4 text-brand-primary" /> 8 Deliveries/mo (6 + 2 EXTRA FREE)
                   </li>
                   <li className="flex items-center gap-2">
                     <CheckCircle className="w-4 h-4 text-brand-secondary" /> 2 deliveries/week (Tues & Fri)
@@ -122,7 +122,7 @@ export default function SubscriptionsPage() {
 
         </div>
 
-        {/* Comparison Table */}
+        {/* Comparison Table 1: One-time vs Subscription */}
         <div className="mt-20">
           <div className="text-center mb-10 max-w-md mx-auto">
             <h3 className="font-heading text-xl sm:text-2xl font-extrabold text-brand-textDark">
@@ -146,7 +146,7 @@ export default function SubscriptionsPage() {
                 <tr>
                   <td className="p-4 sm:p-6 font-bold text-brand-textDark">Pricing Structure</td>
                   <td className="p-4 sm:p-6">Higher Cost (₹149/pack + Delivery)</td>
-                  <td className="p-4 sm:p-6 text-brand-primary font-bold">Lower Cost (₹125/pack equivalent + FREE Delivery)</td>
+                  <td className="p-4 sm:p-6 text-brand-primary font-bold">Lower Cost (₹124.8/pack equivalent + FREE Delivery)</td>
                 </tr>
                 <tr>
                   <td className="p-4 sm:p-6 font-bold text-brand-textDark">Harvest Guarantee</td>
@@ -165,6 +165,107 @@ export default function SubscriptionsPage() {
                 </tr>
               </tbody>
             </table>
+          </div>
+        </div>
+
+        {/* Comparison Table 2: Market Competitor Benchmark */}
+        <div className="mt-20">
+          <div className="text-center max-w-2xl mx-auto mb-10 space-y-2">
+            <span className="text-[10px] font-extrabold text-brand-primary uppercase tracking-widest bg-brand-primary/10 px-3 py-1 rounded-full">
+              Value Breakdown
+            </span>
+            <h3 className="font-heading text-xl sm:text-3xl font-extrabold text-brand-textDark">
+              How FarmHour Compares in the Market
+            </h3>
+            <p className="text-xs text-brand-textLight">
+              See why our ₹999/month Essential Plan delivers unmatched frequency, volume, and freshness compared to regional microgreens suppliers.
+            </p>
+          </div>
+
+          <div className="bg-white rounded-3xl border border-slate-100 shadow-md overflow-hidden max-w-5xl mx-auto">
+            <div className="overflow-x-auto">
+              <table className="w-full border-collapse text-left text-xs sm:text-sm">
+                <thead>
+                  <tr className="bg-brand-bg border-b border-slate-200 font-heading font-extrabold text-brand-textDark">
+                    <th className="p-4 sm:p-5">Metric / Feature</th>
+                    <th className="p-4 sm:p-5 text-brand-primary bg-brand-primary/5 font-extrabold border-x border-brand-primary/15">
+                      <div className="flex items-center gap-1.5">
+                        <Sprout className="w-4 h-4 text-brand-primary" />
+                        <span>FarmHour Essential</span>
+                      </div>
+                    </th>
+                    <th className="p-4 sm:p-5 text-slate-600">Regional Metro Growers</th>
+                    <th className="p-4 sm:p-5 text-slate-600">Inter-City Courier Farms</th>
+                    <th className="p-4 sm:p-5 text-slate-600">Standard Organic Vendors</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100 font-medium text-slate-700">
+                  <tr>
+                    <td className="p-4 sm:p-5 font-bold text-brand-textDark">Monthly Subscription Price</td>
+                    <td className="p-4 sm:p-5 font-extrabold text-brand-primary bg-brand-primary/5 border-x border-brand-primary/15">₹999 / month</td>
+                    <td className="p-4 sm:p-5">₹999 / month</td>
+                    <td className="p-4 sm:p-5">₹999 / month</td>
+                    <td className="p-4 sm:p-5">₹999 - ₹1,200 / month</td>
+                  </tr>
+                  <tr>
+                    <td className="p-4 sm:p-5 font-bold text-brand-textDark">Quantity Per Delivery</td>
+                    <td className="p-4 sm:p-5 font-extrabold text-brand-primary bg-brand-primary/5 border-x border-brand-primary/15">100g per delivery</td>
+                    <td className="p-4 sm:p-5">100g per delivery</td>
+                    <td className="p-4 sm:p-5">100g per delivery</td>
+                    <td className="p-4 sm:p-5">50g - 100g per delivery</td>
+                  </tr>
+                  <tr>
+                    <td className="p-4 sm:p-5 font-bold text-brand-textDark">Number of Deliveries</td>
+                    <td className="p-4 sm:p-5 font-extrabold text-brand-primary bg-brand-primary/5 border-x border-brand-primary/15">8 Deliveries (6 + 2 EXTRA FREE)</td>
+                    <td className="p-4 sm:p-5">4 Deliveries / month</td>
+                    <td className="p-4 sm:p-5">4 Deliveries / month</td>
+                    <td className="p-4 sm:p-5">4 Deliveries / month</td>
+                  </tr>
+                  <tr>
+                    <td className="p-4 sm:p-5 font-bold text-brand-textDark">Total Monthly Harvest Quantity</td>
+                    <td className="p-4 sm:p-5 font-extrabold text-brand-primary bg-brand-primary/5 border-x border-brand-primary/15">800g Total (600g + 200g FREE)</td>
+                    <td className="p-4 sm:p-5">400g Total / month</td>
+                    <td className="p-4 sm:p-5">400g Total / month</td>
+                    <td className="p-4 sm:p-5">200g - 400g Total / month</td>
+                  </tr>
+                  <tr>
+                    <td className="p-4 sm:p-5 font-bold text-brand-textDark">Effective Cost Per 100g Delivery</td>
+                    <td className="p-4 sm:p-5 font-extrabold text-brand-primary bg-brand-primary/5 border-x border-brand-primary/15">₹124.88 / 100g (with FREE bonus)</td>
+                    <td className="p-4 sm:p-5">₹249.75 / 100g pack</td>
+                    <td className="p-4 sm:p-5">₹249.75 / 100g pack</td>
+                    <td className="p-4 sm:p-5">₹249.75 - ₹300 / pack</td>
+                  </tr>
+                  <tr>
+                    <td className="p-4 sm:p-5 font-bold text-brand-textDark">Delivery Frequency</td>
+                    <td className="p-4 sm:p-5 font-bold text-brand-primary bg-brand-primary/5 border-x border-brand-primary/15">2 Deliveries / Week (Tues & Fri)</td>
+                    <td className="p-4 sm:p-5">1 Delivery / Week</td>
+                    <td className="p-4 sm:p-5">1 Delivery / Week</td>
+                    <td className="p-4 sm:p-5">Weekly / On-demand</td>
+                  </tr>
+                  <tr>
+                    <td className="p-4 sm:p-5 font-bold text-brand-textDark">Harvest to Doorstep Speed</td>
+                    <td className="p-4 sm:p-5 font-bold text-brand-primary bg-brand-primary/5 border-x border-brand-primary/15">2 - 4 Hours (Hyperlocal)</td>
+                    <td className="p-4 sm:p-5">8 - 18 Hours (City transit)</td>
+                    <td className="p-4 sm:p-5">12 - 24 Hours (Inter-city courier)</td>
+                    <td className="p-4 sm:p-5">24 - 48 Hours (Cold store)</td>
+                  </tr>
+                  <tr>
+                    <td className="p-4 sm:p-5 font-bold text-brand-textDark">Home Delivery Fee</td>
+                    <td className="p-4 sm:p-5 font-bold text-brand-primary bg-brand-primary/5 border-x border-brand-primary/15">FREE Doorstep Delivery</td>
+                    <td className="p-4 sm:p-5">Extra delivery charges per order</td>
+                    <td className="p-4 sm:p-5">₹50 - ₹100 courier charge</td>
+                    <td className="p-4 sm:p-5">Separate shipping fee</td>
+                  </tr>
+                  <tr>
+                    <td className="p-4 sm:p-5 font-bold text-brand-textDark">Growing Medium & Safety</td>
+                    <td className="p-4 sm:p-5 font-bold text-brand-primary bg-brand-primary/5 border-x border-brand-primary/15">Sterilized Organic Cocopeat</td>
+                    <td className="p-4 sm:p-5">Soil / Mixed media</td>
+                    <td className="p-4 sm:p-5">Soil / Standard cocopeat</td>
+                    <td className="p-4 sm:p-5">Outdoor field soil</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </div>
 

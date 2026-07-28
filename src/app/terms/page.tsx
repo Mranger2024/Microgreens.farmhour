@@ -28,7 +28,7 @@ export default function TermsPage() {
         <section className="space-y-3">
           <h2 className="font-heading text-lg font-bold">2. Subscription Rules</h2>
           <p className="text-xs sm:text-sm text-brand-textLight leading-relaxed">
-            Subscribers receive 8 deliveries per month (2 per week: Tuesday and Friday). Invoices are raised monthly. Subscriptions can be paused or canceled by notifying our team via WhatsApp 48 hours prior to the next scheduled harvest cycle.
+            Subscribers receive 8 deliveries per month (6 + 2 EXTRA FREE deliveries, sent 2 per week: Tuesday and Friday). Invoices are raised monthly. Subscriptions can be paused or canceled by notifying our team via WhatsApp 48 hours prior to the next scheduled harvest cycle.
           </p>
         </section>
 

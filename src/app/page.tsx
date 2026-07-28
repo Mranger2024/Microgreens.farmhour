@@ -270,7 +270,7 @@ export default function Home() {
                 </p>
                 <div className="grid grid-cols-2 gap-4 text-xs font-semibold pt-4">
                   <div className="flex items-center gap-2">
-                    <CheckCircle className="w-4 h-4 text-brand-accent" /> 8 Deliveries per Month
+                    <CheckCircle className="w-4 h-4 text-brand-accent" /> 8 Deliveries/mo (6 + 2 EXTRA FREE)
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle className="w-4 h-4 text-brand-accent" /> Rotating Microgreens Mix
@@ -303,7 +303,7 @@ export default function Home() {
                     </div>
                     <div className="flex justify-between">
                       <span className="text-brand-textLight">Total Deliveries:</span>
-                      <span className="font-bold text-brand-textDark">8 Packs</span>
+                      <span className="font-bold text-brand-textDark">8 Packs (6 + 2 EXTRA FREE) </span>
                     </div>
                   </div>
                   <Link
@@ -488,7 +488,7 @@ export default function Home() {
                 </span>
               </summary>
               <p className="text-xs text-brand-textLight leading-relaxed mt-2.5 pl-1">
-                The FarmHour Essential subscription costs ₹999/month and includes 8 deliveries (2 deliveries per week: every Tuesday and Friday). In each delivery, you receive a rotating variety of fresh microgreens (e.g. broccoli, radish, sunflower shoots, pea shoots, or our signature mix) cut that very morning. Delivery is completely free.
+                The FarmHour Essential subscription costs ₹999/month and includes 8 deliveries (6 + 2 EXTRA FREE deliveries, sent twice per week: every Tuesday and Friday). In each delivery, you receive a rotating variety of fresh microgreens (e.g. broccoli, radish, sunflower shoots, pea shoots, or our signature mix) cut that very morning. Delivery is completely free.
               </p>
             </details>
 
