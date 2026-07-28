@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description: "Learn what microgreens are, how they differ from sprouts and mature veggies, and their scientific health benefits. Freshly grown and delivered in Nellore & Kavali.",
   keywords: "microgreens vs sprouts, broccoli microgreens benefits, nutritional benefits of microgreens, superfoods Nellore",
   alternates: {
-    canonical: "https://farmhour.in/what-are-microgreens",
+    canonical: "https://microgreens.farmhour.in/what-are-microgreens",
   },
 };
 

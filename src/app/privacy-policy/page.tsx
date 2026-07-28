@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Privacy Policy | FarmHour Microgreens",
   description: "Read our privacy guidelines. We protect client contact details and payment records for orders across Nellore & Kavali.",
   alternates: {
-    canonical: "https://farmhour.in/privacy-policy",
+    canonical: "https://microgreens.farmhour.in/privacy-policy",
   },
 };
 
@@ -49,7 +49,7 @@ export default function PrivacyPolicyPage() {
         <section className="space-y-3">
           <h2 className="font-heading text-lg font-bold">5. Contact Support</h2>
           <p className="text-xs sm:text-sm text-brand-textLight leading-relaxed">
-            If you have questions about your personal records, please email our security officer at <a href="mailto:hello@farmhour.in" className="text-brand-primary font-bold hover:underline">hello@farmhour.in</a>.
+            If you have questions about your personal records, please email our security officer at <a href="mailto:microgreens@farmhour.in" className="text-brand-primary font-bold hover:underline">microgreens@farmhour.in</a>.
           </p>
         </section>
       </div>

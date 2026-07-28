@@ -96,8 +96,8 @@ export const Footer: React.FC = () => {
             </li>
             <li className="flex items-center gap-3">
               <Mail className="w-4 h-4 text-brand-secondary" />
-              <a href="mailto:hello@farmhour.in" className="hover:text-brand-secondary transition-colors">
-                hello@farmhour.in
+              <a href="mailto:microgreens@farmhour.in" className="hover:text-brand-secondary transition-colors">
+                microgreens@farmhour.in
               </a>
             </li>
           </ul>

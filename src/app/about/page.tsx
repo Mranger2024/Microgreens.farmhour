@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   description: "Read the story behind FarmHour. Why we started our soil-free vertical indoor farm in Nellore & Kavali to battle pesticide-heavy agricultural supply chains.",
   keywords: "about farmhour, organic farming Nellore, pesticide free vegetables Kavali",
   alternates: {
-    canonical: "https://farmhour.in/about",
+    canonical: "https://microgreens.farmhour.in/about",
   },
 };
 

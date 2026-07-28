@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://farmhour.in";
+  const baseUrl = "https://microgreens.farmhour.in";
   const currentDate = new Date();
 
   const routes = [

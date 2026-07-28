@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Shipping & Delivery Policy | FarmHour Microgreens",
   description: "Learn about our local delivery practices in Nellore and Kavali. Fresh harvest guarantee with free shipping on subscriptions.",
   alternates: {
-    canonical: "https://farmhour.in/delivery-policy",
+    canonical: "https://microgreens.farmhour.in/delivery-policy",
   },
 };
 

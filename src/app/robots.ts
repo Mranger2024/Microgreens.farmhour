@@ -22,7 +22,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/", "/admin/", "/profile/"],
       }
     ],
-    sitemap: "https://farmhour.in/sitemap.xml",
-    host: "https://farmhour.in",
+    sitemap: "https://microgreens.farmhour.in/sitemap.xml",
+    host: "https://microgreens.farmhour.in",
   };
 }

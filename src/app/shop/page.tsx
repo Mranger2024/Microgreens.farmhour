@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description: "Browse our fresh, soil-free hydroponic microgreens harvested same day. Broccoli, Radish, Sunflower, Pea Shoots, Mustard, and Signature Mix. Delivery across Nellore & Kavali.",
   keywords: "Buy microgreens Nellore, buy microgreens Kavali, broccoli microgreens Nellore, pea shoots Nellore, organic salad greens",
   alternates: {
-    canonical: "https://farmhour.in/shop",
+    canonical: "https://microgreens.farmhour.in/shop",
   },
 };
 
@@ -75,7 +75,7 @@ export default function ShopPage() {
     "@type": "ItemList",
     "name": "FarmHour Microgreen Packs",
     "description": "Fresh hydroponic microgreen packs available for delivery in Nellore & Kavali.",
-    "url": "https://farmhour.in/shop",
+    "url": "https://microgreens.farmhour.in/shop",
     "numberOfItems": allProducts.length,
     "itemListElement": allProducts.map((p, idx) => ({
       "@type": "ListItem",
@@ -90,7 +90,7 @@ export default function ShopPage() {
           "price": p.price,
           "priceCurrency": "INR",
           "availability": "https://schema.org/InStock",
-          "url": "https://farmhour.in/shop"
+          "url": "https://microgreens.farmhour.in/shop"
         }
       }
     }))

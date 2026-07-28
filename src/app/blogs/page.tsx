@@ -134,7 +134,7 @@ export default function BlogsPage() {
           "name": "FarmHour Microgreens",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://farmhour.in/logo.png"
+            "url": "https://microgreens.farmhour.in/logo.png"
           }
         },
         "description": readingBlog.excerpt

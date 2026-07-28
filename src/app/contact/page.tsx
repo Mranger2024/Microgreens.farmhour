@@ -106,8 +106,8 @@ export default function ContactPage() {
                 <div>
                   <h3 className="font-heading text-sm font-extrabold text-brand-textDark">Email Queries</h3>
                   <p className="text-xs text-brand-textLight mt-1 leading-relaxed">
-                    <a href="mailto:hello@farmhour.in" className="font-bold text-brand-primary hover:underline">
-                      hello@farmhour.in
+                    <a href="mailto:microgreens@farmhour.in" className="font-bold text-brand-primary hover:underline">
+                      microgreens@farmhour.in
                     </a>
                   </p>
                 </div>

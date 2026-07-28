@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Terms of Service | FarmHour Microgreens",
   description: "Review terms of service. Guidelines for subscriptions, cancellations, and order deliveries in Nellore & Kavali.",
   alternates: {
-    canonical: "https://farmhour.in/terms",
+    canonical: "https://microgreens.farmhour.in/terms",
   },
 };
 
