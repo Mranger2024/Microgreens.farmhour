@@ -3,6 +3,7 @@ import "./globals.css";
 import { CartProvider } from "@/context/CartContext";
 import SplashScreen from "@/components/SplashScreen";
 import LayoutWrapper from "@/components/LayoutWrapper";
+import { PostHogProvider } from "@/components/PostHogProvider";
 
 export const viewport: Viewport = {
   themeColor: "#16A34A",
@@ -169,10 +170,12 @@ export default function RootLayout({
         <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Content File" />
       </head>
       <body className="antialiased min-h-screen flex flex-col justify-between bg-brand-bg text-brand-textDark">
-        <CartProvider>
-          <SplashScreen />
-          <LayoutWrapper>{children}</LayoutWrapper>
-        </CartProvider>
+        <PostHogProvider>
+          <CartProvider>
+            <SplashScreen />
+            <LayoutWrapper>{children}</LayoutWrapper>
+          </CartProvider>
+        </PostHogProvider>
       </body>
     </html>
   );

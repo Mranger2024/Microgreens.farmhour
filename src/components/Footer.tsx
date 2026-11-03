@@ -88,11 +88,16 @@ export const Footer: React.FC = () => {
                 </span>
               </div>
             </li>
-            <li className="flex items-center gap-3">
-              <Phone className="w-4 h-4 text-brand-secondary" />
+            <li className="flex  items-start gap-3">
+             <Phone className="w-4 h-4 text-brand-secondary" />
+             <div className="flex flex-col  gap-1.5">
               <a href="tel:+918688440114" className="hover:text-brand-secondary transition-colors">
                 +91 86884 40114
               </a>
+              <a href="tel:+916303101409" className="hover:text-brand-secondary transition-colors">
+                +91 63031 01409
+              </a>
+             </div>
             </li>
             <li className="flex items-center gap-3">
               <Mail className="w-4 h-4 text-brand-secondary" />

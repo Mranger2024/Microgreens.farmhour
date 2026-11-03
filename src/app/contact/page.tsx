@@ -89,9 +89,14 @@ export default function ContactPage() {
                 <div>
                   <h3 className="font-heading text-sm font-extrabold text-brand-textDark">WhatsApp & Calls</h3>
                   <p className="text-xs text-brand-textLight mt-1 leading-relaxed">
-                    <a href="tel:+918688440114" className="font-bold text-brand-primary hover:underline">
-                      +91 86884 40114
-                    </a>
+                    <div className="flex flex-col  gap-1">
+                      <a href="tel:+918688440114" className="hover:text-brand-secondary transition-colors">
+                        +91 86884 40114
+                      </a>
+                      <a href="tel:+916303101409" className="hover:text-brand-secondary transition-colors">
+                        +91 63031 01409
+                      </a>
+                    </div>
                     <br />
                     Available 9:00 AM to 6:00 PM, Mon-Sat
                   </p>
