@@ -166,7 +166,7 @@ const faqData: FAQItem[] = [
     id: "d2",
     category: "Delivery & Subscriptions",
     question: "How does the FarmHour Essential subscription work?",
-    answer: "For ₹999/month, you get 8 deliveries (6 + 2 EXTRA FREE deliveries, sent twice per week every Tuesday and Friday). In each delivery, you receive a rotating choice of fresh microgreens cut that morning. Delivery is completely free."
+    answer: "For ₹999/month, you get 6 deliveries per month. In each delivery, you receive a rotating choice of fresh microgreens cut that morning. Delivery is completely free."
   },
   {
     id: "d3",

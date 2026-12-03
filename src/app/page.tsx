@@ -2,7 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { TrustBadge } from "@/components/TrustBadge";
 import { ProductCard, Product } from "@/components/ProductCard";
-import { ArrowRight, Leaf, Shield, Sparkles, Sprout, TrendingUp, CheckCircle, Quote, HelpCircle } from "lucide-react";
+import { ArrowRight, Leaf, Shield, Sparkles, Sprout, TrendingUp, CheckCircle, Quote, HelpCircle, Zap, AlertTriangle } from "lucide-react";
 
 // Mock products for preview
 const previewProducts: Product[] = [
@@ -37,7 +37,7 @@ const previewProducts: Product[] = [
 export default function Home() {
   return (
     <div className="relative overflow-hidden">
-      
+
       {/* 1. HERO SECTION */}
       <section className="relative bg-gradient-to-b from-brand-secondaryLight/25 via-white to-brand-bg pt-12 pb-8 md:py-26 overflow-hidden">
         {/* Abstract shapes for premium texture */}
@@ -46,13 +46,13 @@ export default function Home() {
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
-            
+
             {/* Left Column: Messaging & CTAs */}
-            <div className="lg:col-span-7 space-y-8 text-center lg:text-left">
+            <div className="lg:col-span-7 space-y-5 text-center lg:text-left">
               {/* Trust Badge above the fold */}
               <div className="flex justify-center lg:justify-start">
                 <span className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-brand-primary/10 border border-brand-primary/15 text-xs font-bold text-brand-primary">
-                  <Sparkles className="w-3.5 h-3.5" /> FSSAI Licensed & MSME Certified
+                  <Sparkles className="w-3.5 h-3.5" /> One Habit That Changes Your Life
                 </span>
               </div>
 
@@ -63,7 +63,7 @@ export default function Home() {
               </h1>
 
               <p className="text-base sm:text-lg text-brand-textLight max-w-2xl mx-auto lg:mx-0 leading-relaxed font-medium">
-                Nutrient-dense superfoods grown locally in our soil-free climate indoor farm, harvested fresh, and delivered twice a week across <strong className="text-brand-textDark font-semibold">Nellore & Kavali</strong>.
+                Over <strong className="text-brand-textDark font-semibold">82% of Indians</strong> suffer from hidden cellular malnutrition despite full meals. Our bodies are starved of vital living enzymes. FarmHour delivers fresh microgreens with up to <strong className="text-brand-textDark font-semibold">40x more Sulforaphane, antioxidants, and active vitamins</strong>—delivered fresh harvest across <strong className="text-brand-textDark font-semibold">Nellore & Kavali</strong>.
               </p>
 
               {/* Action Buttons */}
@@ -82,6 +82,8 @@ export default function Home() {
                   Shop Fresh Packs
                 </Link>
               </div>
+
+              
 
               {/* Trust badges row */}
               <div className="pt-6 border-t border-slate-100/80">
@@ -103,8 +105,8 @@ export default function Home() {
                   <div className="flex items-center gap-1.5 mb-1 bg-white/20 backdrop-blur-md px-2.5 py-0.5 rounded-full w-max text-[9px] font-extrabold tracking-wider uppercase">
                     <Sprout className="w-3 h-3 text-brand-accent" /> Live Farm Photo
                   </div>
-                  <h3 className="font-heading text-lg font-bold">Pesticide-Free Hydroponics</h3>
-                  <p className="text-xs text-slate-200 mt-0.5">Grown inside our Nellore tech facility</p>
+                  <h3 className="font-heading text-lg font-bold">Pesticide-Free</h3>
+                  <p className="text-xs text-slate-200 mt-0.5">Grown with care and hygiene </p>
                 </div>
               </div>
             </div>
@@ -112,6 +114,108 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* 3. DRAMATIC COMPARISON: 1 HANDFUL VS 1 BUCKET */}
+      <section className="py-20 bg-brand-bg border-y border-slate-100">
+        <div className="max-w-[90rem] mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
+            <span className="text-xs font-bold text-brand-primary uppercase tracking-widest bg-brand-primary/10 px-3.5 py-1.5 rounded-full inline-flex items-center gap-1.5">
+              <Zap className="w-3.5 h-3.5 text-brand-primary" /> Potency Comparison
+            </span>
+            <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-textDark">
+              1 Handful of Living Microgreens <br />
+              <span className="text-brand-primary">Outperforms a Bucket of Cooked Veggies</span>
+            </h2>
+            <p className="text-sm sm:text-base text-brand-textLight">
+              Why forcing kids and elders to eat big bowls of boiled vegetables fails, and how a crunchy 30g serving delivers complete daily cellular protection.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-5xl mx-auto items-stretch">
+            {/* The FarmHour Advantage */}
+            <div className="bg-white rounded-[2.5rem] p-8 sm:p-10 border-2 border-brand-primary shadow-xl relative overflow-hidden flex flex-col justify-between">
+              <div className="absolute top-0 right-0 bg-brand-primary text-white text-[10px] font-extrabold uppercase px-4 py-1.5 rounded-bl-2xl">
+                The Living Gold Standard
+              </div>
+              <div className="space-y-6">
+                <div>
+                  <span className="text-xs font-bold text-brand-primary uppercase tracking-wider">FarmHour Hydroponics</span>
+                  <h3 className="font-heading text-2xl font-extrabold text-brand-textDark mt-1">
+                    1 Handful (30g) Living Microgreens
+                  </h3>
+                </div>
+
+                <div className="space-y-4 text-xs sm:text-sm text-slate-700">
+                  <div className="flex items-start gap-3">
+                    <CheckCircle className="w-5 h-5 text-brand-primary shrink-0 mt-0.5" />
+                    <p><strong className="text-brand-textDark">40x - 50x Bioavailable Sulforaphane:</strong> Neutralizes carcinogens, aids liver detox, and reduces systemic vascular inflammation.</p>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <CheckCircle className="w-5 h-5 text-brand-primary shrink-0 mt-0.5" />
+                    <p><strong className="text-brand-textDark">100% Living Active Enzymes:</strong> Cut from live beds and delivered within 2–4 hours of harvest—still respirating and active.</p>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <CheckCircle className="w-5 h-5 text-brand-primary shrink-0 mt-0.5" />
+                    <p><strong className="text-brand-textDark">Guaranteed Zero Pesticides:</strong> Grown in sterilized organic medium using RO water in temperature-controlled indoor vertical racks.</p>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <CheckCircle className="w-5 h-5 text-brand-primary shrink-0 mt-0.5" />
+                    <p><strong className="text-brand-textDark">Kid-Approved Taste:</strong> Sweet, tender, and crunchy. Children happily eat it sprinkled over dosas, eggs, dal-rice, and sandwiches.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="mt-8 pt-6 border-t border-slate-100 flex items-center justify-between bg-brand-secondaryLight/20 p-4 rounded-2xl">
+                <div>
+                  <p className="text-xs font-bold text-brand-textDark">Daily Serving Cost:</p>
+                  <p className="text-[11px] text-slate-500">Less than a roadside snack</p>
+                </div>
+                <span className="text-2xl font-extrabold text-brand-primary">~₹33 / day</span>
+              </div>
+            </div>
+
+            {/* The Market Greens Problem */}
+            <div className="bg-slate-50 rounded-[2.5rem] p-8 sm:p-10 border border-slate-200/80 shadow-sm relative overflow-hidden flex flex-col justify-between">
+              <div className="space-y-6">
+                <div>
+                  <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">Supermarket & Mandi Produce</span>
+                  <h3 className="font-heading text-2xl font-extrabold text-slate-700 mt-1">
+                    1.5 kg of Market Cooked Greens
+                  </h3>
+                </div>
+
+                <div className="space-y-4 text-xs sm:text-sm text-slate-600">
+                  <div className="flex items-start gap-3">
+                    <AlertTriangle className="w-5 h-5 text-amber-500 shrink-0 mt-0.5" />
+                    <p><strong className="text-slate-800">Severe Nutrient Depletion:</strong> Stored for 5–8 days in transit and cold storage, losing up to 70% of sensitive vitamins before you buy.</p>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <AlertTriangle className="w-5 h-5 text-amber-500 shrink-0 mt-0.5" />
+                    <p><strong className="text-slate-800">Boiling Kills Vital Enzymes:</strong> Frying in oil or pressure cooking destroys heat-sensitive glucosinolates and active vitamin C.</p>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <AlertTriangle className="w-5 h-5 text-amber-500 shrink-0 mt-0.5" />
+                    <p><strong className="text-slate-800">Chemical Pesticide Residue:</strong> Standard farms use repeated chemical sprays that seep through soil and plant tissues.</p>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <AlertTriangle className="w-5 h-5 text-amber-500 shrink-0 mt-0.5" />
+                    <p><strong className="text-slate-800">Dinner Table Battles:</strong> Children and family members dread eating big bowls of bitter, limp greens every day.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="mt-8 pt-6 border-t border-slate-200 flex items-center justify-between p-4 rounded-2xl bg-white border border-slate-200/60">
+                <div>
+                  <p className="text-xs font-bold text-slate-700">Effective Cost & Waste:</p>
+                  <p className="text-[11px] text-slate-500">Includes spoilage & trimming loss</p>
+                </div>
+                <span className="text-xl font-extrabold text-slate-600">High Waste + Chemicals</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
 
       {/* 2. BENEFITS SECTION */}
       <section className="py-20 bg-white">
@@ -256,7 +360,7 @@ export default function Home() {
           <div className="gradient-bg rounded-[2.5rem] p-8 md:p-16 text-white relative overflow-hidden shadow-2xl">
             {/* Decorative background visual elements */}
             <div className="absolute top-0 right-0 w-80 h-80 rounded-full bg-white/5 blur-3xl"></div>
-            
+
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
               <div className="lg:col-span-7 space-y-6">
                 <span className="inline-block text-[10px] font-extrabold uppercase bg-white/20 text-brand-accent px-3 py-1 rounded-full">
@@ -270,13 +374,13 @@ export default function Home() {
                 </p>
                 <div className="grid grid-cols-2 gap-4 text-xs font-semibold pt-4">
                   <div className="flex items-center gap-2">
-                    <CheckCircle className="w-4 h-4 text-brand-accent" /> 8 Deliveries/mo (6 + 2 EXTRA FREE)
+                    <CheckCircle className="w-4 h-4 text-brand-accent" /> 6 Deliveries/mo
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle className="w-4 h-4 text-brand-accent" /> Rotating Microgreens Mix
                   </div>
                   <div className="flex items-center gap-2">
-                    <CheckCircle className="w-4 h-4 text-brand-accent" /> 2 deliveries/week (Tues & Fri)
+                    <CheckCircle className="w-4 h-4 text-brand-accent" /> Scheduled Weekly Deliveries
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle className="w-4 h-4 text-brand-accent" /> Free Local Home Delivery
@@ -303,7 +407,7 @@ export default function Home() {
                     </div>
                     <div className="flex justify-between">
                       <span className="text-brand-textLight">Total Deliveries:</span>
-                      <span className="font-bold text-brand-textDark">8 Packs (6 + 2 EXTRA FREE) </span>
+                      <span className="font-bold text-brand-textDark">6 Packs</span>
                     </div>
                   </div>
                   <Link
@@ -488,7 +592,7 @@ export default function Home() {
                 </span>
               </summary>
               <p className="text-xs text-brand-textLight leading-relaxed mt-2.5 pl-1">
-                The FarmHour Essential subscription costs ₹999/month and includes 8 deliveries (6 + 2 EXTRA FREE deliveries, sent twice per week: every Tuesday and Friday). In each delivery, you receive a rotating variety of fresh microgreens (e.g. broccoli, radish, sunflower shoots, pea shoots, or our signature mix) cut that very morning. Delivery is completely free.
+                The FarmHour Essential subscription costs ₹999/month and includes 6 deliveries per month. In each delivery, you receive a rotating variety of fresh microgreens (e.g. broccoli, radish, sunflower shoots, pea shoots, or our signature mix) cut that very morning. Delivery is completely free.
               </p>
             </details>
 

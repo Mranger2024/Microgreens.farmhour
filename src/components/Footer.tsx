@@ -24,7 +24,7 @@ export const Footer: React.FC = () => {
               <img src="/fssai.png" alt="FSSAI Logo" className="h-7 object-contain" />
               <div className="flex flex-col">
                 <span className="text-[7px] text-slate-500 leading-none uppercase tracking-wider font-bold">License No.</span>
-                <span className="text-[9px] font-extrabold text-slate-900 leading-none mt-1">20124987654321</span>
+                <span className="text-[9px] font-extrabold text-slate-900 leading-none mt-1">xxxxxxxxxxxxxx</span>
               </div>
             </div>
             <div className="flex items-center gap-2.5 bg-white px-2 py-2 rounded-xl border border-slate-200 shadow-sm">
@@ -89,15 +89,15 @@ export const Footer: React.FC = () => {
               </div>
             </li>
             <li className="flex  items-start gap-3">
-             <Phone className="w-4 h-4 text-brand-secondary" />
-             <div className="flex flex-col  gap-1.5">
-              <a href="tel:+918688440114" className="hover:text-brand-secondary transition-colors">
-                +91 86884 40114
-              </a>
-              <a href="tel:+916303101409" className="hover:text-brand-secondary transition-colors">
-                +91 63031 01409
-              </a>
-             </div>
+              <Phone className="w-4 h-4 text-brand-secondary" />
+              <div className="flex flex-col  gap-1.5">
+                <a href="tel:+918688440114" className="hover:text-brand-secondary transition-colors">
+                  +91 86884 40114
+                </a>
+                <a href="tel:+916303101409" className="hover:text-brand-secondary transition-colors">
+                  +91 63031 01409
+                </a>
+              </div>
             </li>
             <li className="flex items-center gap-3">
               <Mail className="w-4 h-4 text-brand-secondary" />
